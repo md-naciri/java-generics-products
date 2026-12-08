@@ -1,6 +1,6 @@
 # Product Management System
 
-This project is a simple Java application developed as part of a **university practical session** (*TP universitaire*). It demonstrates the use of generics.
+This project is a simple Java application. It demonstrates the use of generics.
 
 ## Project Structure
 - **`Produit`**: A class representing the product entity with attributes and methods.
@@ -9,4 +9,3 @@ This project is a simple Java application developed as part of a **university pr
 - **`Application`**: The main class containing the interactive menu for managing products.
 
 ---
-**Developed under a university practical session (*TP universitaire*).**
